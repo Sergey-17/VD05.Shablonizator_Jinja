@@ -12,18 +12,33 @@
   <div class="featured-recipes">
     <h2>Популярные рецепты</h2>
     <div class="recipe-grid">
-      <div class="recipe-card">
-        <h3>🍝 Паста Карбонара</h3>
-        <p>Классический итальянский рецепт с беконом и сыром пармезан</p>
-      </div>
-      <div class="recipe-card">
-        <h3>🥘 Щи с квашеной капустой</h3>
-        <p>Традиционный русский суп с квашеной капустой и мясом</p>
-      </div>
-      <div class="recipe-card">
-        <h3>🍰 Тирамису</h3>
-        <p>Нежный итальянский десерт с кофе и маскарпоне</p>
-      </div>
+      <a href="{{ url_for('recipes') }}#carbonara" class="recipe-card">
+        <div class="recipe-image">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&h=300&fit=crop&crop=center" alt="Паста Карбонара" loading="lazy">
+        </div>
+        <div class="recipe-content">
+          <h3>🍝 Паста Карбонара</h3>
+          <p>Классический итальянский рецепт с беконом и сыром пармезан</p>
+        </div>
+      </a>
+      <a href="{{ url_for('recipes') }}#shchi" class="recipe-card">
+        <div class="recipe-image">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400&h=300&fit=crop&crop=center" alt="Щи с квашеной капустой" loading="lazy">
+        </div>
+        <div class="recipe-content">
+          <h3>🥘 Щи с квашеной капустой</h3>
+          <p>Традиционный русский суп с квашеной капустой и мясом</p>
+        </div>
+      </a>
+      <a href="{{ url_for('recipes') }}#tiramisu" class="recipe-card">
+        <div class="recipe-image">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=300&fit=crop&crop=center" alt="Тирамису" loading="lazy">
+        </div>
+        <div class="recipe-content">
+          <h3>🍰 Тирамису</h3>
+          <p>Нежный итальянский десерт с кофе и маскарпоне</p>
+        </div>
+      </a>
     </div>
   </div>
 {% endblock %}
