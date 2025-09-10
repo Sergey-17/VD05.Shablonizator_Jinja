@@ -1,0 +1,6 @@
+FLASK_HOST=127.0.0.1
+PORT=5000
+FLASK_DEBUG=1
+SITE_NAME=Вкусные истории
+SITE_DESCRIPTION=Кулинарный блог с рецептами и историями о еде
+
